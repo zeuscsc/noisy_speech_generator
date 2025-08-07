@@ -1,4 +1,14 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:07.520
-parameters.We are defining the bounds and call GPyOpt dot methods Bayesian optimization.We pass the
+00:00:00.010 --> 00:00:01.640
+Hyper parameters we are defining the bounds,
+
+00:00:02.150 --> 00:00:04.680
+and call GPyOpt dot methods,
+
+00:00:05.290 --> 00:00:06.580
+Bayesian optimization,
+
+00:00:07.020 --> 00:00:07.520
+we pass the,
+
